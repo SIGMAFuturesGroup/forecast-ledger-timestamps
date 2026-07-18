@@ -9,7 +9,7 @@ It holds the cryptographic timestamps for the SIGMA Forecast Ledger's frozen sna
 The SIGMA Forecast Ledger records probabilistic forecasts for active geopolitical flashpoints. Every entry is **pre-registered**: a full probability distribution over defined outcomes, an explicit resolution date, and an objective resolution criterion, all fixed *before* the outcome is known — and each is scored on resolution with a multi-category Brier score against a stated benchmark. The ledger is append-only; a revised view is a new dated entry, never an edit.
 
 - **Engine:** UCPF v2.7.5 (frozen)
-- **Latest snapshot:** 23 June 2026
+- **Latest snapshot:** 15 July 2026
 - **Method:** pre-registered · scored · benchmarked — see [sigmafutures.group](https://sigmafutures.group)
 
 ## The record
@@ -26,6 +26,8 @@ Each snapshot is an independent, self-contained freeze of the ledger, with its o
 | 22 Jun 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20260622.xlsx` | `e089ef7b1c5dc8c17c318a1192e90b6c411617f4aa75533d3e54dbeafab368f9` | `SIGMA-Forecast-Ledger-PUBLIC-20260622.xlsx.ots` |
 | 23 Jun 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20260623.csv` | `35457ded71b34c2a39ca5284dd8ad8abc48caf75e3311751f30ea701bb1aca79` | `SIGMA-Forecast-Ledger-PUBLIC-20260623.csv.ots` |
 | 23 Jun 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20260623.xlsx` | `5be53258261b4e7559283d169db769c02c6dce940c1dfeaea551dd47c5ae386c` | `SIGMA-Forecast-Ledger-PUBLIC-20260623.xlsx.ots` |
+| 15 Jul 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20260715.csv` | `cb960f3fb3bd4b358ccc28d79ad57af62a47c7a041f2419f972e99c294492fb9` | `SIGMA-Forecast-Ledger-PUBLIC-20260715.csv.ots` |
+| 15 Jul 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20260715.xlsx` | `09e4c6e133cc02adb8a619656f4000361d1753557ba6830b1ab92665d355e16a` | `SIGMA-Forecast-Ledger-PUBLIC-20260715.xlsx.ots` |
 
 A SHA-256 is a content fingerprint: it depends only on a file's bytes, not its name, and changes completely if even one character changes. The `.ots` files are [OpenTimestamps](https://opentimestamps.org) proofs that anchor these fingerprints to a Bitcoin block.
 
