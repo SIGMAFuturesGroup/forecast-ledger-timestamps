@@ -9,7 +9,7 @@ It holds the cryptographic timestamps for the SIGMA Forecast Ledger's frozen sna
 The SIGMA Forecast Ledger records probabilistic forecasts for active geopolitical flashpoints. Every entry is **pre-registered**: a full probability distribution over defined outcomes, an explicit resolution date, and an objective resolution criterion, all fixed *before* the outcome is known — and each is scored on resolution with a multi-category Brier score against a stated benchmark. The ledger is append-only; a revised view is a new dated entry, never an edit.
 
 - **Engine:** UCPF v2.7.5 (frozen)
-- **Latest snapshot:** 29 July 2026
+- **Latest snapshot:** 30 July 2026
 - **Method:** pre-registered · scored · benchmarked — see [sigmafutures.group](https://sigmafutures.group)
 
 ## The record
@@ -34,6 +34,8 @@ Each snapshot is an independent, self-contained freeze of the ledger, with its o
 | 21 Jul 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20260721.xlsx` | `11718f58c018f6300f70d30a9715fe08532cd62d7ef52ddeda133a5f8d792da0` | `SIGMA-Forecast-Ledger-PUBLIC-20260721.xlsx.ots` |
 | 29 Jul 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20260729.csv` | `80d8711c3013961260f3c08029c9dac61cd8ab0c13aaff5408d0cba3d715c4a5` | `SIGMA-Forecast-Ledger-PUBLIC-20260729.csv.ots` |
 | 29 Jul 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20260729.xlsx` | `ba82de36477e0e24fa3314b5ea024a2367982495557b51452c94ca66dc1673f8` | `SIGMA-Forecast-Ledger-PUBLIC-20260729.xlsx.ots` |
+| 30 Jul 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20260730.csv` | `a013a7869e073212ffe9fd99819398e309103fcb9a2f11a70255f92225a0110f` | `SIGMA-Forecast-Ledger-PUBLIC-20260730.csv.ots` |
+| 30 Jul 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20260730.xlsx` | `b9501050f788b73beaa041c1cd3bf0a9855883c9cea0868e3004eef87b9c64af` | `SIGMA-Forecast-Ledger-PUBLIC-20260730.xlsx.ots` |
 
 A SHA-256 is a content fingerprint: it depends only on a file's bytes, not its name, and changes completely if even one character changes. The `.ots` files are [OpenTimestamps](https://opentimestamps.org) proofs that anchor these fingerprints to a Bitcoin block.
 
@@ -59,6 +61,10 @@ A match means the file is byte-identical to the one anchored to Bitcoin on the s
 
 - It **does** establish that a specific ledger existed, complete and unaltered, no later than the timestamped date — the guarantee against back-dating or post-hoc editing.
 - It **does not** disclose the forecasts. The contents are members-only; this record commits to them without revealing them, and individual entries are released by SIGMA as they resolve.
+
+## Known issues
+
+- **SF-025 (29 Jul 2026)** carries a §9.7.5 overlay four-way that should read `n/a` under its active-war classification (as SF-007/015/019 do). The discrepancy is diagnostic-only — no published probability is affected — and is recorded here rather than altered, since snapshots are immutable.
 
 ---
 
