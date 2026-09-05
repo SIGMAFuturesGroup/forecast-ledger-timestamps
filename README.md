@@ -42,6 +42,8 @@ Each snapshot is an independent, self-contained freeze of the ledger, with its o
 | 4 Aug 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20260804.xlsx` | `009d71a7d99830ae9d9fe14ca9ba3b51082b25cde8ee375e94441ae93b75fe06` | `SIGMA-Forecast-Ledger-PUBLIC-20260804.xlsx.ots` |
 | 14 Aug 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20260814.csv` | `cd31db04c8677e28e7634fd5507e4a4d74bb381b2cc6b05f275c47e2a544057d` | `SIGMA-Forecast-Ledger-PUBLIC-20260814.csv.ots` |
 | 14 Aug 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20260814.xlsx` | `b5b658bfac48e42e3883728a6bdf867f05a54ca1fb6cf14d90b6307453a50dd3` | `SIGMA-Forecast-Ledger-PUBLIC-20260814.xlsx.ots` |
+| 31 Aug 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20260831.csv` | `8057ac53dc8814e2cd10f2e8d4b4ba418cf0b772069c16ee873b54d066ea0e21` | `SIGMA-Forecast-Ledger-PUBLIC-20260831.csv.ots` |
+| 31 Aug 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20260831.xlsx` | `9140a2cb52d4c44e0adb5af67759dc018636c764e20bbe0047bd7063d747cc28` | `SIGMA-Forecast-Ledger-PUBLIC-20260831.xlsx.ots` |
 
 A SHA-256 is a content fingerprint: it depends only on a file's bytes, not its name, and changes completely if even one character changes. The `.ots` files are [OpenTimestamps](https://opentimestamps.org) proofs that anchor these fingerprints to a Bitcoin block.
 
