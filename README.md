@@ -77,6 +77,7 @@ A match means the file is byte-identical to the one anchored to Bitcoin on the s
 ## Known issues
 
 - **SF-025 (29 Jul 2026)** carries a §9.7.5 overlay four-way that should read `n/a` under its active-war classification (as SF-007/015/019 do). The discrepancy is diagnostic-only — no published probability is affected — and is recorded here rather than altered, since snapshots are immutable.
+- **SF-033 (28 Nov 2026)** carries three wording errors in its key drivers that were corrected after the snapshot was stamped. The armies are massed near the border, not “on three fronts”. Fire around Badme was reported by conflict monitors, not confirmed as “exchanged”. Outside pressure makes restraint costlier to abandon; it does not “hold” it. The remaining corrections, in the key drivers, dominant pathway and resolution criterion, are punctuation only. No probability, marker or resolution test is affected. The errors are recorded here rather than altered, since snapshots are immutable.
 
 ---
 
