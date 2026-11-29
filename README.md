@@ -2,7 +2,7 @@
 
 This repository is the **public proof-of-record** for the SIGMA Forecast Ledger, a pre-registered geopolitical conflict-forecasting product from SIGMA Futures Group.
 
-It holds the cryptographic timestamps for the SIGMA Forecast Ledger's frozen snapshots — **not** the ledger's contents. The forecasts themselves are members-only ([sigmafutures.group](https://sigmafutures.group)). What this repository proves to anyone, without their having to trust SIGMA, is that each snapshot existed and was anchored to the Bitcoin blockchain on its date below — so no forecast in it can have been added, altered, or back-dated after the fact.
+It holds the cryptographic timestamps for the SIGMA Forecast Ledger's frozen snapshots — **not** the ledger's contents. The forecasts themselves are members-only ([sigmafutures.group](https://sigmafutures.group)). What this repository proves to anyone, without their having to trust SIGMA, is that each snapshot existed, complete, no later than the Bitcoin block its proof names — so no forecast in it can have been added or altered after that block. The dates below are the snapshots' own dates. For five of them the block is later; see Known issues.
 
 ## What the ledger is
 
@@ -58,26 +58,27 @@ A SHA-256 is a content fingerprint: it depends only on a file's bytes, not its n
 - *Web:* at [opentimestamps.org](https://opentimestamps.org), drop in a `.ots` file; it reports the Bitcoin block and date.
 - *Command line:* `pip install opentimestamps-client`, then `ots verify SIGMA-Forecast-Ledger-PUBLIC-20260619.csv.ots` (with the original file in the same folder).
 
-*This repository holds the proofs, not the files, so a full file-plus-proof check is possible once a snapshot is released.*
+*This repository holds the proofs, not the files, so a full file-plus-proof check needs the file, which members can request.*
 
-**2 — Confirm a released file matches (when SIGMA discloses one).** SIGMA releases specific snapshots as forecasts resolve. To confirm a released file is the exact one timestamped here, compute its SHA-256 and check it against the table above:
+**2 — Confirm that a file matches (members).** Members can request any snapshot. To confirm that it is the exact one timestamped here, compute its SHA-256 and check it against the table above:
 
 ```
 shasum -a 256 SIGMA-Forecast-Ledger-PUBLIC-20260619.csv               # macOS / Linux
 certutil -hashfile SIGMA-Forecast-Ledger-PUBLIC-20260619.csv SHA256   # Windows
 ```
 
-A match means the file is byte-identical to the one anchored to Bitcoin on the snapshot date — unaltered, in full.
+A match means the file is byte-identical to the one anchored to Bitcoin in the block its proof names — unaltered, in full.
 
 ## What this does and does not establish
 
-- It **does** establish that a specific ledger existed, complete and unaltered, no later than the timestamped date — the guarantee against back-dating or post-hoc editing.
+- It **does** establish that a specific ledger existed, complete and unaltered, no later than the date of its Bitcoin block — the guarantee against anything being added or edited after that date.
 - It **does not** disclose the forecasts. The contents are members-only; this record commits to them without revealing them, and individual entries are released by SIGMA as they resolve.
 
 ## Known issues
 
 - **SF-025 (29 Jul 2026)** carries a §9.7.5 overlay four-way that should read `n/a` under its active-war classification (as SF-007/015/019 do). The discrepancy is diagnostic-only — no published probability is affected — and is recorded here rather than altered, since snapshots are immutable.
 - **SF-033 (28 Nov 2026)** carries three wording errors in its key drivers that were corrected after the snapshot was stamped. The armies are massed near the border, not “on three fronts”. Fire around Badme was reported by conflict monitors, not confirmed as “exchanged”. Outside pressure makes restraint costlier to abandon; it does not “hold” it. The remaining corrections, in the key drivers, dominant pathway and resolution criterion, are punctuation only. No probability, marker or resolution test is affected. The errors are recorded here rather than altered, since snapshots are immutable.
+- **Five snapshots were anchored after the date in their name** (times in UTC): 31 Jul 2026 in block 960500, 1 Aug 03:13; 4 Aug 2026 in block 962127, 12 Aug; 14 Aug 2026 in block 962741, 16 Aug; 31 Aug 2026 in block 965599, 5 Sep; 22 Nov 2026 in block 977307, 24 Nov. The proofs show that these files existed by the block date. They do not show it for any earlier date. The other ten were anchored on the date in their name. Until 29 November 2026 this page said that every snapshot was anchored on its own date, which was wrong for these five.
 
 ---
 

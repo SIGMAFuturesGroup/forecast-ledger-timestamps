@@ -1,0 +1,4 @@
+# Keep ledger files and proofs byte for byte, so that they match their published SHA-256.
+*.csv  -text
+*.xlsx -text
+*.ots  -text
