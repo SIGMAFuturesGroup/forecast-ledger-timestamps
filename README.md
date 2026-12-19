@@ -9,7 +9,7 @@ It holds the cryptographic timestamps for the SIGMA Forecast Ledger's frozen sna
 The SIGMA Forecast Ledger records probabilistic forecasts for active geopolitical flashpoints. Every entry is **pre-registered**: a full probability distribution over defined outcomes, an explicit resolution date, and an objective resolution criterion, all fixed *before* the outcome is known — and each is scored on resolution with a multi-category Brier score against a stated benchmark. The ledger is append-only; a revised view is a new dated entry, never an edit.
 
 - **Engine:** UCPF v2.7.6 (frozen)
-- **Latest snapshot:** 14 December 2026
+- **Latest snapshot:** 19 December 2026
 - **Method:** pre-registered · scored · benchmarked — see [sigmafutures.group](https://sigmafutures.group)
 
 ## The record
@@ -52,6 +52,8 @@ Each snapshot is an independent, self-contained freeze of the ledger, with its o
 | 7 Dec 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20261207.xlsx` | `4367030f92eb1f183f8398d3217fc02a34b02afc4c453f59972a62a295566a26` | `SIGMA-Forecast-Ledger-PUBLIC-20261207.xlsx.ots` |
 | 14 Dec 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20261214.csv` | `2a67aa96012a2dd9e17a74d5dfd2f93a7f0d4c7c5f7509b390338affdaae725f` | `SIGMA-Forecast-Ledger-PUBLIC-20261214.csv.ots` |
 | 14 Dec 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20261214.xlsx` | `131f4651a4433e27995e85ac891059a4d12c6222c4fb6902620a0fe351e89406` | `SIGMA-Forecast-Ledger-PUBLIC-20261214.xlsx.ots` |
+| 19 Dec 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20261219.csv` | `11893be52c118d7dc884bed1a53407a008c6bc64f53fed5012825b97c5c1d44f` | `SIGMA-Forecast-Ledger-PUBLIC-20261219.csv.ots` |
+| 19 Dec 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20261219.xlsx` | `795ef2ff0c7c7e7afb235b709fa05d287a2bb7eeac02bd99fa5c1e07eef15cc3` | `SIGMA-Forecast-Ledger-PUBLIC-20261219.xlsx.ots` |
 
 A SHA-256 is a content fingerprint: it depends only on a file's bytes, not its name, and changes completely if even one character changes. The `.ots` files are [OpenTimestamps](https://opentimestamps.org) proofs that anchor these fingerprints to a Bitcoin block.
 
