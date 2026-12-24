@@ -9,7 +9,7 @@ It holds the cryptographic timestamps for the SIGMA Forecast Ledger's frozen sna
 The SIGMA Forecast Ledger records probabilistic forecasts for active geopolitical flashpoints. Every entry is **pre-registered**: a full probability distribution over defined outcomes, an explicit resolution date, and an objective resolution criterion, all fixed *before* the outcome is known — and each is scored on resolution with a multi-category Brier score against a stated benchmark. The ledger is append-only; a revised view is a new dated entry, never an edit.
 
 - **Engine:** UCPF v2.7.6 (frozen)
-- **Latest snapshot:** 19 December 2026
+- **Latest snapshot:** 24 December 2026
 - **Method:** pre-registered · scored · benchmarked — see [sigmafutures.group](https://sigmafutures.group)
 
 ## The record
@@ -56,6 +56,8 @@ Each snapshot is an independent, self-contained freeze of the ledger, with its o
 | 19 Dec 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20261219.xlsx` | `795ef2ff0c7c7e7afb235b709fa05d287a2bb7eeac02bd99fa5c1e07eef15cc3` | `SIGMA-Forecast-Ledger-PUBLIC-20261219.xlsx.ots` |
 | 23 Dec 2026 | `SIGMA-Forecast-Resolutions-PUBLIC-20261223.csv` | `1c3ba48fb9bbf3853206fa59309f7dca05412e66331b57bf80c396ac573d1a39` | `SIGMA-Forecast-Resolutions-PUBLIC-20261223.csv.ots` |
 | 23 Dec 2026 | `SIGMA-Forecast-Resolutions-PUBLIC-20261223.xlsx` | `5d2c07c76a6e7fdde5a2d425b9130d4aae2f5aef6c5545e00c6744d3b74c8eac` | `SIGMA-Forecast-Resolutions-PUBLIC-20261223.xlsx.ots` |
+| 24 Dec 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20261224.csv` | `e4ce86bbf9c998a02d2c1a6d204cd008b911b07fa0badf0a7f3f98837c5a991a` | `SIGMA-Forecast-Ledger-PUBLIC-20261224.csv.ots` |
+| 24 Dec 2026 | `SIGMA-Forecast-Ledger-PUBLIC-20261224.xlsx` | `f6daae899955269372887cd1d2c97b9554e664aa98fb27e20dfa1b39635a69f9` | `SIGMA-Forecast-Ledger-PUBLIC-20261224.xlsx.ots` |
 
 A SHA-256 is a content fingerprint: it depends only on a file's bytes, not its name, and changes completely if even one character changes. The `.ots` files are [OpenTimestamps](https://opentimestamps.org) proofs that anchor these fingerprints to a Bitcoin block.
 
